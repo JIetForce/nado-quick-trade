@@ -23,15 +23,20 @@
 # misc
 .DS_Store
 *.pem
+/logs
 
 # debug
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
+.npm-cache
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+!.env.testnet.example
+!.env.mainnet.example
 
 # vercel
 .vercel
